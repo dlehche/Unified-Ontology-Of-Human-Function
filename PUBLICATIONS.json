@@ -116,6 +116,21 @@
           "record": "https://zenodo.org/records/23180973",
           "doi": "10.5281/zenodo.23180973",
           "license": "CC-BY-NC-4.0"
+        },
+        {
+          "id": "human-function-mechanisms-and-disease",
+          "title": "Human Function: A Unified Framework for Understanding Biological Mechanisms and Disease Across Scales",
+          "titleChinese": "人体功能：从微观生命机制到疾病的统一理解",
+          "manuscriptRevision": "R3",
+          "record": "https://zenodo.org/records/24492974",
+          "doi": null,
+          "status": "author-reported-english-deposit-archive-metadata-unverified",
+          "repository": "https://github.com/dlehche/Human-Function-World-Model/tree/main/papers/human-function-mechanisms-and-disease",
+          "relationToUohf": "related biological and conceptual research; not an UOHF version or ontology release",
+          "languageEditions": [
+            "en",
+            "zh"
+          ]
         }
       ]
     }
