@@ -102,6 +102,8 @@ UOHF Definition 2.1 是当前权威总体框架，恢复人体功能对内部需
 
 **HFWM 相关专题研究（R3，2026年11月）：** [《人体功能：从微观生命机制到疾病的统一理解》](https://github.com/dlehche/Human-Function-World-Model/tree/main/papers/human-function-mechanisms-and-disease)。[中文完整论文](https://github.com/dlehche/Human-Function-World-Model/tree/main/papers/human-function-mechanisms-and-disease/HUMAN_FUNCTION_MECHANISMS_DISEASE_ZH.md) · [English](https://github.com/dlehche/Human-Function-World-Model/tree/main/papers/human-function-mechanisms-and-disease/HUMAN_FUNCTION_MECHANISMS_DISEASE_EN.md) · [作者提供的 Zenodo 记录](https://zenodo.org/records/24492974)。本文从生物学角度展开 UOHF 人体功能定义及能力关系，是同一项研究的中英文版本，不构成 UOHF 新版本或本体发布。英文存档上传由作者确认，其实时存档元数据尚未独立核实。
 
+**HFWM 相关专题理论研究（2026年11月26日）：** [《为什么疾病模型、健康模型与生理模型不足以理解人的身体所有问题？——人体功能作为统一科学基础》](https://github.com/dlehche/Human-Function-World-Model/blob/main/papers/human-function-bodily-problems/README.zh-CN.md)。[中文完整论文](https://github.com/dlehche/Human-Function-World-Model/blob/main/papers/human-function-bodily-problems/HUMAN_FUNCTION_BODILY_PROBLEMS_ZH.md) · [English](https://github.com/dlehche/Human-Function-World-Model/blob/main/papers/human-function-bodily-problems/HUMAN_FUNCTION_BODILY_PROBLEMS_EN.md) · [Zenodo 记录 24562805](https://zenodo.org/records/24562805)。本文继承 UOHF 定义和形式关系，论证受限疾病、健康与生理表征对人的身体问题的解释边界。中英文为同一项研究；作者已确认归档发布，具体归档元数据尚未独立核实。这是 HFWM 下游专题研究，不构成新的 UOHF 版本或本体发布。
+
 ## UOHF 解决什么问题
 
 UOHF 不替代医学、生理、康复、运动、心理或其他专业知识。它解决的是人体功能本身的共同语义问题：

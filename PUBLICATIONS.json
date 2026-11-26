@@ -131,6 +131,22 @@
             "en",
             "zh"
           ]
+        },
+        {
+          "id": "human-function-bodily-problems",
+          "title": "Why Disease, Health, and Physiological Models Alone Are Insufficient for Understanding All of a Person’s Bodily Problems — Human Function as a Unifying Scientific Foundation",
+          "titleChinese": "为什么疾病模型、健康模型与生理模型不足以理解人的身体所有问题？——人体功能作为统一科学基础",
+          "manuscriptDate": "2026-11-26",
+          "record": "https://zenodo.org/records/24562805",
+          "doi": null,
+          "status": "author-reported-zenodo-publication-metadata-not-independently-verified",
+          "repository": "https://github.com/dlehche/Human-Function-World-Model/tree/main/papers/human-function-bodily-problems",
+          "relationToUohf": "downstream focused theoretical research applying inherited definitions and relations; not an UOHF version or ontology release",
+          "languageEditions": [
+            "en",
+            "zh"
+          ],
+          "languageBoundary": "One study; archive file list unverified"
         }
       ]
     }
