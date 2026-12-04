@@ -15,6 +15,13 @@ Each UOHF publication is governed by the license and attribution conditions atta
 - **A Formal Framework for Human Function in UOHF** — Version 1.0 — CC BY-NC 4.0 — [10.5281/zenodo.21721599](https://doi.org/10.5281/zenodo.21721599)
 - **The UOHF Human Function Capacity System, Version 1.0** — CC BY-NC 4.0 — [10.5281/zenodo.21975100](https://doi.org/10.5281/zenodo.21975100)
 
+Additional focused publications (author-reported Zenodo deposits; live record-specific license not independently retrieved):
+
+- [From Molecules and Cells to the Whole Person: Unified Semantics and Realization Relations of Multiscale Biological Functional Capacities](papers/multiscale-biological-capacities/RIGHTS_AND_REUSE.md) — [10.5281/zenodo.24809512](https://doi.org/10.5281/zenodo.24809512)
+- [Human Function and Bodily Experience: Linking Multiscale Biological Functioning to Subjective Experiences and Symptoms](papers/bodily-experience/RIGHTS_AND_REUSE.md) — [10.5281/zenodo.24809636](https://doi.org/10.5281/zenodo.24809636)
+
+For these new papers, public repository access does not itself grant additional reuse permission. Consult the corresponding record for the applicable terms.
+
 The machine-readable status of UOHF records is maintained in [PUBLICATIONS.json](PUBLICATIONS.json).
 
 ## 2. Related HFWM publications / 相关 HFWM 出版物
@@ -31,7 +38,7 @@ Scholarly citation, bibliographic reference, and linking are permitted and encou
 
 ## 4. Translation, adaptation, mapping, and implementation / 翻译、改写、映射与实现
 
-Current UOHF publications are identified as **Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)**. Public reproduction, distribution, translation, adaptation, and other non-commercial reuse of copyright-protected publication content must comply with the applicable license terms, including attribution and indication of modifications.
+Established UOHF publication records identify **Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)**. For the new focused publications, consult the record-specific license. Public reproduction, distribution, translation, adaptation, and other non-commercial reuse of copyright-protected publication content must comply with the applicable license terms, including attribution and indication of modifications.
 
 Scientific facts, ideas, methods, and other uncopyrightable elements are not converted into proprietary rights merely because they are described in a UOHF publication.
 

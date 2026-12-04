@@ -84,6 +84,72 @@
       "repositoryReleaseDate": "2026-08-17",
       "catalogueStatus": "scholarly-snapshot",
       "runtimeReleaseStatus": "separately-governed-not-implied-by-publication"
+    },
+    {
+      "id": "multiscale-biological-capacities",
+      "title": "From Molecules and Cells to the Whole Person: Unified Semantics and Realization Relations of Multiscale Biological Functional Capacities",
+      "titleChinese": "从分子、细胞到完整人：多尺度生物功能能力的统一语义与实现关系",
+      "manuscriptDate": "2026-12-04",
+      "publicationDate": null,
+      "frameworkVersion": null,
+      "publicationRevision": null,
+      "record": "https://zenodo.org/records/24809512",
+      "doi": "10.5281/zenodo.24809512",
+      "doiStatus": "author-supplied-not-independently-verified",
+      "zenodoRecordStatus": "author-reported-deposit-live-metadata-not-independently-verified",
+      "license": null,
+      "licenseStatus": "record-specific-not-independently-retrieved",
+      "status": "focused-publication",
+      "repositoryPath": "papers/multiscale-biological-capacities/README.md",
+      "languageEditions": [
+        "en",
+        "zh"
+      ],
+      "languageBoundary": "One study per DOI; both repository Word manuscripts supplied by author; Zenodo file list and byte identity unverified",
+      "researchScope": "conceptual-and-semantic-methods",
+      "ontologyReleaseStatus": "not-an-authoritative-framework-version-or-formal-ontology-release",
+      "runtimeReleaseStatus": "not-implied-by-publication",
+      "sourceFiles": {
+        "en": "papers/multiscale-biological-capacities/MULTISCALE_BIOLOGICAL_CAPACITIES_EN.docx",
+        "zh": "papers/multiscale-biological-capacities/MULTISCALE_BIOLOGICAL_CAPACITIES_ZH.docx"
+      },
+      "readingCopies": {
+        "en": "papers/multiscale-biological-capacities/MULTISCALE_BIOLOGICAL_CAPACITIES_EN.md",
+        "zh": "papers/multiscale-biological-capacities/MULTISCALE_BIOLOGICAL_CAPACITIES_ZH.md"
+      }
+    },
+    {
+      "id": "bodily-experience",
+      "title": "Human Function and Bodily Experience: Linking Multiscale Biological Functioning to Subjective Experiences and Symptoms",
+      "titleChinese": "人体功能与身体感受：从分子、细胞到完整人的功能运行与主观体验及症状的关系",
+      "manuscriptDate": "2026-12-04",
+      "publicationDate": null,
+      "frameworkVersion": null,
+      "publicationRevision": null,
+      "record": "https://zenodo.org/records/24809636",
+      "doi": "10.5281/zenodo.24809636",
+      "doiStatus": "author-supplied-not-independently-verified",
+      "zenodoRecordStatus": "author-reported-deposit-live-metadata-not-independently-verified",
+      "license": null,
+      "licenseStatus": "record-specific-not-independently-retrieved",
+      "status": "focused-publication",
+      "repositoryPath": "papers/bodily-experience/README.md",
+      "languageEditions": [
+        "en",
+        "zh"
+      ],
+      "languageBoundary": "One study per DOI; both repository Word manuscripts supplied by author; Zenodo file list and byte identity unverified",
+      "researchScope": "conceptual-and-semantic-methods",
+      "ontologyReleaseStatus": "not-an-authoritative-framework-version-or-formal-ontology-release",
+      "runtimeReleaseStatus": "not-implied-by-publication",
+      "sourceFiles": {
+        "en": "papers/bodily-experience/HUMAN_FUNCTION_BODILY_EXPERIENCE_EN.docx",
+        "zh": "papers/bodily-experience/HUMAN_FUNCTION_BODILY_EXPERIENCE_ZH.docx"
+      },
+      "readingCopies": {
+        "en": "papers/bodily-experience/HUMAN_FUNCTION_BODILY_EXPERIENCE_EN.md",
+        "zh": "papers/bodily-experience/HUMAN_FUNCTION_BODILY_EXPERIENCE_ZH.md"
+      }
     }
   ],
   "separateHistoricalPublications": [

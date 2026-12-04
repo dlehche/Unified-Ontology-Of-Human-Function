@@ -22,6 +22,19 @@ Human function is the body's capacity to be appropriately engaged to meet intern
 - Unification in UOHF: https://doi.org/10.5281/zenodo.21635694
 - Human Function Capacity System V1.0 (DOI registered; Zenodo record published): https://doi.org/10.5281/zenodo.21975100
 
+## Focused UOHF research papers (author manuscripts, 4 December 2026)
+
+- From Molecules and Cells to the Whole Person: Unified Semantics and Realization Relations of Multiscale Biological Functional Capacities
+  - Author-supplied DOI: https://doi.org/10.5281/zenodo.24809512
+  - English: https://github.com/dlehche/Unified-Ontology-Of-Human-Function/blob/main/papers/multiscale-biological-capacities/MULTISCALE_BIOLOGICAL_CAPACITIES_EN.md
+  - 中文: https://github.com/dlehche/Unified-Ontology-Of-Human-Function/blob/main/papers/multiscale-biological-capacities/MULTISCALE_BIOLOGICAL_CAPACITIES_ZH.md
+- Human Function and Bodily Experience: Linking Multiscale Biological Functioning to Subjective Experiences and Symptoms
+  - Author-supplied DOI: https://doi.org/10.5281/zenodo.24809636
+  - English: https://github.com/dlehche/Unified-Ontology-Of-Human-Function/blob/main/papers/bodily-experience/HUMAN_FUNCTION_BODILY_EXPERIENCE_EN.md
+  - 中文: https://github.com/dlehche/Unified-Ontology-Of-Human-Function/blob/main/papers/bodily-experience/HUMAN_FUNCTION_BODILY_EXPERIENCE_ZH.md
+
+These are focused conceptual/semantic methods studies, not authoritative framework versions or formal ontology releases. Archive deposit is author-reported; live Zenodo metadata and license were not independently verified.
+
 ## Repository scope
 
 This repository is authoritative for UOHF definitions, ontology identities, type boundaries, governed relations, formal human-function semantics, the public 18-core/104-specific capacity coordinate, and UOHF version governance.

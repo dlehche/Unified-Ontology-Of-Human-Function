@@ -12,7 +12,7 @@
 **机构：** 木梯科技（北京）有限公司  
 **联系邮箱：** dlehche@gmail.com  
 **权威总体框架 DOI：** [10.5281/zenodo.21630406](https://doi.org/10.5281/zenodo.21630406)  
-**许可：** 各篇以对应出版记录为准；当前 UOHF 出版物采用 CC BY-NC 4.0
+**许可：** 各篇以对应出版记录为准；既有 UOHF 出版记录采用 CC BY-NC 4.0；新增专题论文以各自记录为准
 
 > **人体功能，就是身体被正常调用的能力。**
 
@@ -79,6 +79,20 @@ UOHF Definition 2.1 是当前权威总体框架，恢复人体功能对内部需
 
 - Zenodo：[10.5281/zenodo.21635694](https://doi.org/10.5281/zenodo.21635694)
 - [论文入口](papers/unification/README.md)
+
+### 《从分子、细胞到完整人：多尺度生物功能能力的统一语义与实现关系》
+
+- 作者提供的 DOI：[10.5281/zenodo.24809512](https://doi.org/10.5281/zenodo.24809512)
+- [论文概览](papers/multiscale-biological-capacities/README.zh-CN.md) · [中文完整论文](papers/multiscale-biological-capacities/MULTISCALE_BIOLOGICAL_CAPACITIES_ZH.md) · [English full paper](papers/multiscale-biological-capacities/MULTISCALE_BIOLOGICAL_CAPACITIES_EN.md)
+- 承接此前跨尺度生命机制研究的专题理论与语义方法论文。区分局部生物主体、条件性能力、实现过程与证据；组织48条代表性能力、17个生物领域、10类关系，并以43组候选支持路径索引全部18项核心与104项具体完整人能力。外部目录对照涉及Reactome的29项人体顶层通路。成果限于语义组织和有限范围覆盖核对，不是穷尽分子作用的全量图谱或已经实现的完整本体。
+- 作者已确认 Zenodo 归档；实时元数据及许可尚未独立核实。本篇是专题研究，不是本体或 Runtime 发布。
+
+### 《人体功能与身体感受：从分子、细胞到完整人的功能运行与主观体验及症状的关系》
+
+- 作者提供的 DOI：[10.5281/zenodo.24809636](https://doi.org/10.5281/zenodo.24809636)
+- [论文概览](papers/bodily-experience/README.zh-CN.md) · [中文完整论文](papers/bodily-experience/HUMAN_FUNCTION_BODILY_EXPERIENCE_ZH.md) · [English full paper](papers/bodily-experience/HUMAN_FUNCTION_BODILY_EXPERIENCE_EN.md)
+- 承接多尺度能力研究的专题理论与语义方法论文，连接多尺度运行、身体体验、报告及生活影响。组织22个可交叉索引的体验领域及173条带角色的候选关联，涉及84项具体能力及C07独立核心项，另外20项具体能力保持开放状态。区分机制、功能影响、报告与情境关系，不宣称症状与能力一一对应、全部机制均已解释或临床预测效能已经验证。
+- 作者已确认 Zenodo 归档；实时元数据及许可尚未独立核实。本篇是专题研究，不是本体或 Runtime 发布。
 
 ---
 
@@ -170,4 +184,4 @@ flowchart LR
 
 **著作权 © 2026 车雷与木梯科技（北京）有限公司。**
 
-当前 UOHF 出版物采用 **CC BY-NC 4.0**。允许按许可进行学术引用和非商业复用；需要著作权许可的商业使用须另行取得许可。详见 [RIGHTS_AND_REUSE.md](RIGHTS_AND_REUSE.md)。
+既有 UOHF 出版物采用 **CC BY-NC 4.0**；新增两篇专题论文的具体许可尚待独立核实。允许按许可进行学术引用和非商业复用；需要著作权许可的商业使用须另行取得许可。详见 [RIGHTS_AND_REUSE.md](RIGHTS_AND_REUSE.md)。

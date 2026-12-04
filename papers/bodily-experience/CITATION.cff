@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Cite this focused UOHF study using the author-supplied DOI; live Zenodo metadata has not yet been independently verified."
+title: "Human Function and Bodily Experience: Linking Multiscale Biological Functioning to Subjective Experiences and Symptoms"
+type: article
+authors:
+  - family-names: Che
+    given-names: Lei
+    email: dlehche@gmail.com
+    affiliation: "MoveTips Technology (Beijing) Co., Ltd."
+doi: 10.5281/zenodo.24809636
+url: "https://zenodo.org/records/24809636"
+repository-code: "https://github.com/dlehche/Unified-Ontology-Of-Human-Function/tree/main/papers/bodily-experience"
+keywords:
+  - human function
+  - UOHF
+  - whole person
+  - semantic methods

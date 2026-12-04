@@ -12,7 +12,7 @@
 **Affiliation:** MoveTips Technology (Beijing) Co., Ltd.  
 **Correspondence:** dlehche@gmail.com  
 **Authoritative framework DOI:** [10.5281/zenodo.21630406](https://doi.org/10.5281/zenodo.21630406)  
-**Repository/publication licensing:** see each publication record; current UOHF publications use CC BY-NC 4.0
+**Repository/publication licensing:** see each publication record; established UOHF records identify CC BY-NC 4.0; see individual new paper records
 
 > **Human function is the body's capacity to be appropriately engaged to meet internal and external demands.**
 
@@ -86,6 +86,20 @@ The public catalogue is a versioned semantic coordinate set, not a claim of perm
 - [English complete-text index](papers/unification/UOHF_Unification_EN_V1.0.2.md)
 - [中文完整全文索引](papers/unification/UOHF_Unification_ZH_V1.0.2.md)
 - [Overview](papers/unification/README.md)
+
+### From Molecules and Cells to the Whole Person: Unified Semantics and Realization Relations of Multiscale Biological Functional Capacities
+
+- DOI (author supplied): [10.5281/zenodo.24809512](https://doi.org/10.5281/zenodo.24809512)
+- [Overview](papers/multiscale-biological-capacities/README.md) · [Complete English paper](papers/multiscale-biological-capacities/MULTISCALE_BIOLOGICAL_CAPACITIES_EN.md) · [中文完整论文](papers/multiscale-biological-capacities/MULTISCALE_BIOLOGICAL_CAPACITIES_ZH.md)
+- A focused conceptual and semantic-methods study extending the earlier biological-mechanisms paper. It distinguishes local biological bearers, conditional capacities, realization processes and evidence; organizes 48 representative entries, 17 biological domains and 10 relation families; and indexes all 18 core and 104 specific whole-person capacities through 43 proposed support-route groups. Its external crosswalk covers 29 Reactome top-level human pathways. These are finite semantic and coverage results, not an exhaustive molecular atlas or a completed ontology implementation.
+- Author-reported Zenodo deposit; live archive metadata and license not independently verified. This is a focused research paper, not an ontology or runtime release.
+
+### Human Function and Bodily Experience: Linking Multiscale Biological Functioning to Subjective Experiences and Symptoms
+
+- DOI (author supplied): [10.5281/zenodo.24809636](https://doi.org/10.5281/zenodo.24809636)
+- [Overview](papers/bodily-experience/README.md) · [Complete English paper](papers/bodily-experience/HUMAN_FUNCTION_BODILY_EXPERIENCE_EN.md) · [中文完整论文](papers/bodily-experience/HUMAN_FUNCTION_BODILY_EXPERIENCE_ZH.md)
+- A companion conceptual and semantic-methods study relating multiscale functioning to experience, reports and consequences for living. It organizes 22 cross-indexable experience domains and 173 proposed role-typed connections involving 84 specific capacities and C07; 20 specific capacities remain open. It distinguishes mechanism, functional consequence, report route and context. The register does not establish a one-to-one symptom–capacity mapping, all biological causes, or clinical prediction performance.
+- Author-reported Zenodo deposit; live archive metadata and license not independently verified. This is a focused research paper, not an ontology or runtime release.
 
 ---
 
@@ -183,4 +197,4 @@ Paper-specific citation metadata is maintained in each UOHF paper directory. Rep
 
 **Copyright © 2026 Lei Che and MoveTips Technology (Beijing) Co., Ltd.**
 
-Current UOHF publications are identified as **CC BY-NC 4.0**. Academic citation and non-commercial reuse are permitted subject to the applicable license terms. Commercial use of copyright-protected publication content requires separate permission where copyright permission is required. See [RIGHTS_AND_REUSE.md](RIGHTS_AND_REUSE.md).
+Established UOHF publications are identified as **CC BY-NC 4.0**; the two new focused papers retain their publication-specific licensing status pending independent retrieval. Academic citation and non-commercial reuse are permitted subject to the applicable license terms. Commercial use of copyright-protected publication content requires separate permission where copyright permission is required. See [RIGHTS_AND_REUSE.md](RIGHTS_AND_REUSE.md).

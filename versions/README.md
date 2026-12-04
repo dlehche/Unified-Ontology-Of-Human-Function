@@ -15,6 +15,13 @@ This directory preserves the public version history of the Unified Ontology of H
 | **A Formal Framework for Human Function in UOHF** | **1.0** | Focused formal/computational publication / 专题形式化与计算论文 | CC BY-NC 4.0 | [English](../papers/formal-framework/UOHF_Formal_Framework_EN_V1.0.md) | [中文](../papers/formal-framework/UOHF_Formal_Framework_ZH_V1.0.md) | [10.5281/zenodo.21721599](https://doi.org/10.5281/zenodo.21721599) |
 | **The UOHF Human Function Capacity System** | **1.0** | **Zenodo-archived focused publication / Zenodo 已归档专题出版物** | CC BY-NC 4.0 | [English](../papers/capacity-system/source/en/README.md) | [中文](../papers/capacity-system/source/zh/README.md) | [10.5281/zenodo.21975100](https://doi.org/10.5281/zenodo.21975100) |
 
+## Additional unversioned focused studies / 新增未编号专题论文
+
+These are independent focused publications, not a new UOHF framework version. Manuscript date: 4 December 2026. The supplied DOIs and deposits are author-reported; archive metadata and license remain unverified.
+
+- [From Molecules and Cells to the Whole Person: Unified Semantics and Realization Relations of Multiscale Biological Functional Capacities](../papers/multiscale-biological-capacities/README.md) · [中文](../papers/multiscale-biological-capacities/README.zh-CN.md) — [10.5281/zenodo.24809512](https://doi.org/10.5281/zenodo.24809512)
+- [Human Function and Bodily Experience: Linking Multiscale Biological Functioning to Subjective Experiences and Symptoms](../papers/bodily-experience/README.md) · [中文](../papers/bodily-experience/README.zh-CN.md) — [10.5281/zenodo.24809636](https://doi.org/10.5281/zenodo.24809636)
+
 ## Governance rule / 版本治理规则
 
 - The authoritative-framework version identifies the conceptual architecture governing UOHF as a whole.

@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Cite this focused UOHF study using the author-supplied DOI; live Zenodo metadata has not yet been independently verified."
+title: "From Molecules and Cells to the Whole Person: Unified Semantics and Realization Relations of Multiscale Biological Functional Capacities"
+type: article
+authors:
+  - family-names: Che
+    given-names: Lei
+    email: dlehche@gmail.com
+    affiliation: "MoveTips Technology (Beijing) Co., Ltd."
+doi: 10.5281/zenodo.24809512
+url: "https://zenodo.org/records/24809512"
+repository-code: "https://github.com/dlehche/Unified-Ontology-Of-Human-Function/tree/main/papers/multiscale-biological-capacities"
+keywords:
+  - human function
+  - UOHF
+  - whole person
+  - semantic methods
